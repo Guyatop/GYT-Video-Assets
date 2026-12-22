@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Video turnaround studio",
+    "description": "Open the Video turnaround tab, the three-figure turnaround icon at the right of the composer, or the Video turnaround entry in the right-sidebar guide, paste an http(s) video link, and let the current session's vision model read the subject, scene, style, materials, palette, key actions and details. It writes an editable English image prompt, then uses the image-generation plugin to draw front, side and back views plus an asset breakdown sheet (subject, accessories, materials, colors). Results can be previewed, downloaded one by one, or downloaded as a ZIP; edit the prompt and regenerate. Requires a vision-capable session model and a configured dsh-image-gen provider. FFmpeg (about 30 MB) may be downloaded on first use, and page links may additionally download yt-dlp (about 30 MB); direct video links do not need yt-dlp. Only visuals are analyzed, never audio, and frame sampling is not a frame-by-frame check."
+  }
+}

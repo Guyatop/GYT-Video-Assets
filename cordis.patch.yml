@@ -1,0 +1,16 @@
+- insert:
+    - id: gyt-video-assets
+      name: gyt-video-assets
+      config:
+        outputDir: .video-assets
+        frameCount: 8
+        maxFrameEdge: 1024
+        jpegQuality: 3
+        autoDownloadFfmpeg: true
+        autoDownloadYtDlp: true
+        maxVideoBytes: 536870912
+        downloadTimeoutMs: 300000
+        analysisTimeoutMs: 240000
+        allowPrivateHosts: false
+        viewAspectRatio: 3:4
+        assetAspectRatio: 16:9

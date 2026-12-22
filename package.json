@@ -1,0 +1,60 @@
+{
+  "name": "gyt-video-assets",
+  "version": "1.0.0",
+  "description": "GYT (光影探) — DeepSeek Harness plugin: turn a video link into an editable prompt, a front/side/back turnaround and an asset breakdown sheet.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Guyatop",
+  "homepage": "https://github.com/Guyatop/GYT-Video-Assets#readme",
+  "bugs": {
+    "url": "https://github.com/Guyatop/GYT-Video-Assets/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Guyatop/GYT-Video-Assets.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "video",
+    "turnaround",
+    "asset-sheet",
+    "image-generation",
+    "prompt-engineering",
+    "ffmpeg"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
